@@ -16,6 +16,7 @@ InfoSaône - Module Odoo 18 pour Coheliance Formation
 
   "depends" : [
     "is_coheliance18",
+    "account",
   ], 
   "init_xml" : [],            
   "demo_xml" : [],            
