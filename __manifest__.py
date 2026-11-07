@@ -7,7 +7,7 @@
   "category" : "InfoSaône",
   "description": """
 InfoSaône - Module Odoo 18 pour Coheliance Formation
-===================================================
+====================================================
 
 InfoSaône - Module Odoo 18 pour Coheliance Formation
 """,
