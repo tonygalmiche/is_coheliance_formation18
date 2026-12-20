@@ -3,6 +3,9 @@
     <template id="is_external_layout_standard" name="is_external_layout_standard" inherit_id="web.external_layout_standard">
         <xpath expr="//div[@t-attf-class='header o_company_#{company.id}_layout']" position="replace">
             <div t-attf-class="header o_company_#{company.id}_layout">
+                <!-- vides : attendus par account_edi_ubl_cii.layout_invoices_generated_by_odoo (sinon -u d'account en échec) -->
+                <div class="d-flex justify-content-between"/>
+                <div name="company_address"/>
                 <div class="row">
                     <div class="col-8">
                         <img t-if="company.logo" t-att-src="image_data_uri(company.logo)" alt="Logo" style="max-height:25mm;"/>
